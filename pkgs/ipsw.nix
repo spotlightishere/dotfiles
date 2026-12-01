@@ -2,13 +2,13 @@
 
 buildGoLatestModule (final: {
   pname = "ipsw";
-  version = "3.1.757";
+  version = "3.1.758";
 
   src = fetchFromGitHub {
     owner = "blacktop";
     repo = "ipsw";
     tag = "v${final.version}";
-    hash = "sha256-MLJhuAR1SNI/Dn9gTH//tRlOZpf0hWxs99lkRb705aM=";
+    hash = "sha256-z6dHuv7BgQeGDgV4YBhLfS/0ARMBmSCvxj2y90wSqiI=";
   };
 
   # Some modules rely on Go packages that are not open-source.
