@@ -1,13 +1,13 @@
 { frida-python, pkgs, ... }:
 pkgs.python3Packages.buildPythonApplication (finalAttrs: {
   pname = "frida-tools";
-  version = "14.13.0";
+  version = "14.13.1";
   pyproject = true;
 
   src = pkgs.fetchPypi {
     inherit (finalAttrs) version;
     pname = "frida_tools";
-    hash = "sha256-AadPcw9f9KIn7EMwiDqMxbpvV4fy/iupHI7P0E3ZlrA=";
+    hash = "sha256-wNmZQtDzDqmNUosvA5iGF3S9KkwwvO+5JzYrKWQcctg=";
   };
 
   build-system = with pkgs.python3Packages; [
