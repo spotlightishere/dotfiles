@@ -2,13 +2,13 @@
 
 buildGoLatestModule (final: {
   pname = "ipsw";
-  version = "3.1.754";
+  version = "3.1.756";
 
   src = fetchFromGitHub {
     owner = "blacktop";
     repo = "ipsw";
     tag = "v${final.version}";
-    hash = "sha256-Sb1Mv2GDBD++4gSp/R/egoK3X93NlgK5pmhWfGmgu58=";
+    hash = "sha256-8n3T2FGjjknH2h13cMg4pVzZ+PKTm4UKdJ59uVqNZBk=";
   };
 
   # Some modules rely on Go packages that are not open-source.
@@ -19,7 +19,7 @@ buildGoLatestModule (final: {
   # Upstream takes the approach of setting `proxyVendor`,
   # having Go download via its proxy instead of directly vendoring them.
   proxyVendor = true;
-  vendorHash = "sha256-CvgkO/DjDykrij9XfXZUp7kSDRlOTj0IZ52UqbbCIuE=";
+  vendorHash = "sha256-dEXaYFw+EkRAlT5GQd/sJ2qA3a4P70AbPm/PHOkiBy0=";
 
   buildInputs = with pkgs; [
     unicorn
